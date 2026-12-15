@@ -1,0 +1,28 @@
+{
+  "network": "GenLayer Studio Network",
+  "chain_id": 61999,
+  "contract": "0x3751A413e21B9D0B6f54950244B1DF297de091Dd",
+  "deploy_tx": "0x023e363113a4923f444c3cb44cd165b3d7a7b43158b64dbf0625bba30aa9e433",
+  "assessor": "0x251852336fF289D683FFd431e528439Ba8f100e2",
+  "disclosure_url": "https://raw.githubusercontent.com/Fan-Yu0/genlayer-incident-disclosure-gate/master/examples/incident-report.md",
+  "register_tx": "0x498b5dd06420a02bea1e41debdb2a4becb3f48524cc280f185cdb83ebb14e17e",
+  "assess_tx": "0x64abf7466ec25c2591b3525aae3e6908e93a620666c5628f3b72c76a48e607d9",
+  "assessment": {
+    "consistency": "consistent",
+    "decision": 1,
+    "disclosure_days": 2,
+    "disclosure_url": "https://raw.githubusercontent.com/Fan-Yu0/genlayer-incident-disclosure-gate/master/examples/incident-report.md",
+    "incident_id": "inc-2026-014",
+    "max_days_to_disclose": 7,
+    "missing_sections": 0,
+    "publisher": "0x251852336fF289D683FFd431e528439Ba8f100e2",
+    "required_sections": 31,
+    "round": 1,
+    "sections": 31,
+    "state": 1,
+    "summary": "Incident detected and declared on 2026-10-01; publicly disclosed on 2026-10-03, within the 7-day limit. An unrotated staging API key exposed in a public mirror enabled unauthorized reads of 1,240 synthetic test records. Production data and services were unaffected. The key was disabled and rotated, the mirror purged, secret scanning enabled, and staging isolated. A security contact and advisory reference are provided.",
+    "vendor": "Northwind Analytics",
+    "within_sla": true
+  },
+  "captured_at": "2026-11-23T06:40:57Z"
+}
